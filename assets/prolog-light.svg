@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="380" viewBox="0 0 620 380">
+<defs><linearGradient id="i" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#30D158"/><stop offset="100%" stop-color="#0A84FF"/></linearGradient><style>text{font-family:-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', Helvetica, Arial, sans-serif;}</style></defs>
+<rect x="1" y="1" width="618" height="378" rx="28" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1"/>
+<rect x="56" y="56" width="72" height="72" rx="18" fill="url(#i)"/><path d="M80 78 L66 92 L80 106 M104 78 L118 92 L104 106" stroke="#FFFFFF" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="182" font-size="19" font-weight="600" fill="#6E6E73" letter-spacing="0.3">macOS · Developer Tool</text>
+<text x="56" y="232" font-size="40" font-weight="700" fill="#1D1D1F" letter-spacing="-1">Prolog Studio</text>
+<text x="56" y="276" font-size="21" fill="#6E6E73">A VS Code–style IDE for SWI-Prolog.</text>
+<text x="56" y="306" font-size="21" fill="#6E6E73">Live errors, autocomplete, built-in console.</text>
+<text x="56" y="346" font-size="19" font-weight="500" fill="#0066CC">View on GitHub ›</text>
+</svg>
