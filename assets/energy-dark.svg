@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="380" viewBox="0 0 620 380">
+<defs><linearGradient id="i" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#30D158"/><stop offset="100%" stop-color="#64D2FF"/></linearGradient><style>text{font-family:-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', Helvetica, Arial, sans-serif;}</style></defs>
+<rect x="1" y="1" width="618" height="378" rx="28" fill="#1C1C1E" stroke="#38383A" stroke-width="1"/>
+<rect x="56" y="56" width="72" height="72" rx="18" fill="url(#i)"/><path d="M96 70 L76 96 L90 96 L86 114 L108 86 L94 86 Z" fill="#FFFFFF"/>
+<text x="56" y="182" font-size="19" font-weight="600" fill="#A1A1A6" letter-spacing="0.3">Research · Python</text>
+<text x="56" y="232" font-size="40" font-weight="700" fill="#F5F5F7" letter-spacing="-1">Energy Benchmark</text>
+<text x="56" y="276" font-size="21" fill="#A1A1A6">C++ vs Java vs Python on Apple Silicon.</text>
+<text x="56" y="306" font-size="21" fill="#A1A1A6">Python used 56–101× the energy of C++.</text>
+<text x="56" y="346" font-size="19" font-weight="500" fill="#2997FF">View on GitHub ›</text>
+</svg>
