@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="380" viewBox="0 0 620 380">
+<defs><linearGradient id="i" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#BF5AF2"/><stop offset="100%" stop-color="#FF375F"/></linearGradient><style>text{font-family:-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', Helvetica, Arial, sans-serif;}</style></defs>
+<rect x="1" y="1" width="618" height="378" rx="28" fill="#1C1C1E" stroke="#38383A" stroke-width="1"/>
+<rect x="56" y="56" width="72" height="72" rx="18" fill="url(#i)"/><path d="M74 84 L92 74 L110 84 L110 104 L92 114 L74 104 Z M74 84 L92 94 L110 84 M92 94 V114" stroke="#FFFFFF" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="182" font-size="19" font-weight="600" fill="#A1A1A6" letter-spacing="0.3">Shopify App Store</text>
+<text x="56" y="232" font-size="40" font-weight="700" fill="#F5F5F7" letter-spacing="-1">Packly</text>
+<text x="56" y="276" font-size="21" fill="#A1A1A6">Bundles, quantity breaks and cart add-ons</text>
+<text x="56" y="306" font-size="21" fill="#A1A1A6">for Shopify stores. Shipped and live.</text>
+<text x="56" y="346" font-size="19" font-weight="500" fill="#2997FF">Live on the Shopify App Store</text>
+</svg>
